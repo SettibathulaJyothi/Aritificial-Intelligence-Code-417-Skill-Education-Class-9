@@ -28,4 +28,14 @@ AI generated images: https://britannicaeducation.com/blog/quiz-real-or-ai/
 
 Art breeder:https://www.artbreeder.com/
 
+Runway:https://app.runwayml.com/
+
+Gemini:https://gemini.com/
+
+chatgpt:https://chat.openai.com
+
+copilot:https://copilot.microsoft.com/
+
+
+
 
