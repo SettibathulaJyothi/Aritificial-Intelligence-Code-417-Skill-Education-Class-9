@@ -25,3 +25,7 @@ genAI: https://www.artbreeder.com/
 rumway ML: https://runway.com/   
 
 AI generated images: https://britannicaeducation.com/blog/quiz-real-or-ai/  
+
+Art breeder:https://www.artbreeder.com/
+
+
