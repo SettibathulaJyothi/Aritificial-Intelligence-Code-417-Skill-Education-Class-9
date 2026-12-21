@@ -36,6 +36,10 @@ chatgpt:https://chat.openai.com
 
 copilot:https://copilot.microsoft.com/
 
+https://blockly.games/
+
+https://www.gamestolearnenglish.com/
+
 
 
 
